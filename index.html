@@ -98,7 +98,142 @@
         }
 
         .page-bg {
-            background-color: #F6F7F9;
+            background-color: #F2F4F8;
+            background-image: radial-gradient(at 10% 0%, rgba(37, 99, 235, 0.06) 0px, transparent 45%),
+                              radial-gradient(at 90% 10%, rgba(16, 185, 129, 0.05) 0px, transparent 40%);
+        }
+
+        html.dark .page-bg {
+            background-color: #090B0E;
+            background-image: radial-gradient(at 15% 0%, rgba(37, 99, 235, 0.14) 0px, transparent 45%),
+                              radial-gradient(at 85% 5%, rgba(124, 58, 237, 0.10) 0px, transparent 40%);
+        }
+
+        .ui-card {
+            background-color: rgba(255, 255, 255, 0.88);
+            backdrop-filter: blur(18px) saturate(160%);
+            -webkit-backdrop-filter: blur(18px) saturate(160%);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+            border-radius: 20px;
+            box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+        }
+
+        html.dark .ui-card {
+            background-color: rgba(19, 23, 31, 0.82);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+        }
+
+        .hero-glass {
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.94) 0%, rgba(29, 78, 216, 0.96) 55%, rgba(30, 64, 175, 0.98) 100%);
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            border-radius: 24px;
+            box-shadow: 0 12px 32px rgba(37, 99, 235, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+        }
+
+        html.dark .hero-glass {
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.42) 0%, rgba(29, 78, 216, 0.30) 60%, rgba(19, 23, 31, 0.92) 100%);
+            backdrop-filter: blur(22px) saturate(180%);
+            -webkit-backdrop-filter: blur(22px) saturate(180%);
+            border: 1px solid rgba(96, 165, 250, 0.28);
+            box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+        }
+
+        /* Distinct Color-Tinted 2x2 Dashboard KPI Cards */
+        .kpi-card-blue {
+            background-color: rgba(239, 246, 255, 0.9);
+            border: 1px solid rgba(191, 219, 254, 0.8);
+            border-radius: 18px;
+        }
+        html.dark .kpi-card-blue {
+            background-color: rgba(37, 99, 235, 0.14);
+            border: 1px solid rgba(59, 130, 246, 0.26);
+        }
+
+        .kpi-card-green {
+            background-color: rgba(236, 253, 245, 0.9);
+            border: 1px solid rgba(167, 243, 208, 0.8);
+            border-radius: 18px;
+        }
+        html.dark .kpi-card-green {
+            background-color: rgba(16, 185, 129, 0.14);
+            border: 1px solid rgba(52, 211, 153, 0.26);
+        }
+
+        .kpi-card-violet {
+            background-color: rgba(245, 243, 255, 0.9);
+            border: 1px solid rgba(221, 214, 254, 0.8);
+            border-radius: 18px;
+        }
+        html.dark .kpi-card-violet {
+            background-color: rgba(124, 58, 237, 0.14);
+            border: 1px solid rgba(167, 139, 250, 0.26);
+        }
+
+        .kpi-card-amber {
+            background-color: rgba(255, 251, 235, 0.9);
+            border: 1px solid rgba(253, 230, 138, 0.85);
+            border-radius: 18px;
+        }
+        html.dark .kpi-card-amber {
+            background-color: rgba(245, 158, 11, 0.14);
+            border: 1px solid rgba(251, 191, 36, 0.26);
+        }
+
+        .ui-subcard {
+            background-color: rgba(241, 245, 249, 0.85);
+            border: 1px solid rgba(226, 232, 240, 0.75);
+            border-radius: 14px;
+        }
+
+        html.dark .ui-subcard {
+            background-color: rgba(30, 36, 48, 0.78);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+        }
+
+        .ui-topbar {
+            background-color: rgba(242, 244, 248, 0.78);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+            border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+        }
+
+        html.dark .ui-topbar {
+            background-color: rgba(9, 11, 14, 0.76);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        /* Floating Liquid Glass Bottom Pill Nav */
+        .ui-bottom-pill {
+            background-color: rgba(255, 255, 255, 0.84);
+            backdrop-filter: blur(22px) saturate(190%);
+            -webkit-backdrop-filter: blur(22px) saturate(190%);
+            border: 1px solid rgba(255, 255, 255, 0.85);
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+        }
+
+        html.dark .ui-bottom-pill {
+            background-color: rgba(22, 26, 35, 0.82);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 12px 34px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+        }
+
+        .nav-pill-active {
+            background-color: rgba(37, 99, 235, 0.12);
+        }
+        html.dark .nav-pill-active {
+            background-color: rgba(59, 130, 246, 0.22);
+        }
+
+        .sheet-handle {
+            width: 38px;
+            height: 5px;
+            border-radius: 999px;
+            background-color: rgba(148, 163, 184, 0.45);
+            margin: 0 auto 14px auto;
+        }
+        html.dark .sheet-handle {
+            background-color: rgba(255, 255, 255, 0.22);
         }
 
         html.dark .page-bg {
@@ -216,7 +351,7 @@
 
     <!-- Bottom Floating Toast Container -->
     <div id="toastContainer"
-        class="fixed bottom-20 inset-x-0 z-[70] px-4 pointer-events-none flex flex-col items-center justify-center gap-2">
+        class="fixed bottom-24 inset-x-0 z-[70] px-4 pointer-events-none flex flex-col items-center justify-center gap-2">
     </div>
 
     <!-- Clean Top Header Bar -->
@@ -251,9 +386,64 @@
         <!-- ==================== TAB 1: DASHBOARD ==================== -->
         <section id="view-dashboard" class="view-section space-y-3.5">
 
-            <p class="text-[13.5px] text-slate-500 dark:text-slate-400 leading-snug">
-                Track meter readings and TNEB bi-monthly usage (28th → 27th). Everything is stored on this device.
-            </p>
+            <!-- Quick Horizontal Meter Switcher Chips -->
+            <div id="dashMeterChipsBar" class="flex items-center gap-2 overflow-x-auto pb-1 no-scrollbar -mx-1 px-1">
+                <!-- Populated dynamically by renderAll() -->
+            </div>
+
+            <!-- Hero Current Cycle Glass Card -->
+            <div class="hero-glass p-5 text-white space-y-4">
+                <div class="flex items-start justify-between gap-3">
+                    <div class="min-w-0">
+                        <div class="flex items-center gap-1.5 flex-wrap">
+                            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/15 text-[10px] font-bold uppercase tracking-wider text-blue-50">
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-300 animate-pulse"></span>
+                                Active 28th Cycle
+                            </span>
+                            <span id="heroConsumerNoBadge" class="hidden inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-amber-300 text-amber-950 text-[10px] font-extrabold tracking-wide shadow-xs">
+                                SC —
+                            </span>
+                        </div>
+                        <div class="flex items-baseline gap-2 mt-2.5">
+                            <span id="heroCycleUnits" class="text-[42px] font-extrabold leading-none tracking-tight text-amber-200 tabular-nums drop-shadow-xs">0</span>
+                            <span class="text-sm font-bold text-white/95">units</span>
+                        </div>
+                    </div>
+                    <div class="text-right shrink-0">
+                        <span class="text-[11px] font-medium text-blue-100 block">Est. TNEB Bill</span>
+                        <span id="heroCycleBill" class="text-[24px] font-bold leading-tight tabular-nums block">₹0</span>
+                        <span id="heroCycleDays" class="text-[11px] text-blue-100/90 tabular-nums">0 / 60 days</span>
+                    </div>
+                </div>
+
+                <!-- Integrated 500-Unit Subsidy Progress Bar -->
+                <div class="space-y-1.5 pt-1">
+                    <div class="flex items-center justify-between text-[11px]">
+                        <span class="font-semibold text-blue-50">500-Unit Subsidy Limit</span>
+                        <span id="dash500ProgressText" class="font-bold text-white tabular-nums">0 / 500 kWh</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-white/20 rounded-full overflow-hidden">
+                        <div id="dash500ProgressBar" class="h-full bg-emerald-300 rounded-full transition-all duration-500" style="width: 0%"></div>
+                    </div>
+                    <p id="dashPaceNote" class="text-[11.5px] text-blue-50/90">
+                        200 units free when bi-monthly total stays ≤500 kWh.
+                    </p>
+                </div>
+
+                <!-- Primary Tactile CTA inside Hero -->
+                <div class="grid grid-cols-2 gap-2.5 pt-1">
+                    <button type="button" onclick="openReadingModal()"
+                        class="py-3 px-4 rounded-xl bg-white text-blue-700 font-bold text-sm flex items-center justify-center gap-1.5 shadow-sm tap-scale">
+                        <i data-lucide="plus" class="w-4 h-4 stroke-[2.5]"></i>
+                        <span>Log Reading</span>
+                    </button>
+                    <button type="button" onclick="openResetModal()"
+                        class="py-3 px-4 rounded-xl bg-white/15 hover:bg-white/25 text-white font-semibold text-xs flex items-center justify-center gap-1.5 border border-white/20 tap-scale">
+                        <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+                        <span>Reset 28th Cycle</span>
+                    </button>
+                </div>
+            </div>
 
             <!-- 2x2 Distinct Color-Tinted KPI Grid -->
             <div class="grid grid-cols-2 gap-3">
@@ -348,41 +538,11 @@
                 <p id="dashLastReadingMeta" class="text-xs text-slate-400 dark:text-slate-500 uppercase tracking-wide">
                     OPENING · 28TH CYCLE
                 </p>
-            </div>
-
-            <!-- Quick Actions Card -->
-            <div class="ui-card p-4 space-y-3">
-                <h2 class="text-[16px] font-bold text-slate-900 dark:text-white">Quick actions</h2>
-                <button type="button" onclick="openReadingModal()"
-                    class="w-full py-3.5 px-4 rounded-xl bg-[#2563EB] hover:bg-blue-700 text-white font-semibold text-[15px] flex items-center justify-center gap-1.5 shadow-xs tap-scale">
-                    <span>+ Add reading</span>
+                <button type="button" onclick="downloadBiMonthPDF()"
+                    class="w-full mt-2 py-2.5 px-3 rounded-xl ui-subcard hover:opacity-85 text-slate-700 dark:text-slate-200 text-xs font-semibold flex items-center justify-center gap-1.5 tap-scale">
+                    <i data-lucide="file-text" class="w-3.5 h-3.5 text-blue-600 dark:text-blue-400"></i>
+                    <span>Export Bi-Month PDF Statement</span>
                 </button>
-                <div class="grid grid-cols-2 gap-2.5">
-                    <button type="button" onclick="openResetModal()"
-                        class="py-2.5 px-3 rounded-xl ui-subcard hover:opacity-85 text-slate-700 dark:text-slate-200 text-xs font-semibold flex items-center justify-center gap-1.5 tap-scale">
-                        <i data-lucide="rotate-ccw" class="w-3.5 h-3.5 text-slate-500"></i>
-                        <span>Reset 28th Cycle</span>
-                    </button>
-                    <button type="button" onclick="downloadBiMonthPDF()"
-                        class="py-2.5 px-3 rounded-xl ui-subcard hover:opacity-85 text-slate-700 dark:text-slate-200 text-xs font-semibold flex items-center justify-center gap-1.5 tap-scale">
-                        <i data-lucide="file-text" class="w-3.5 h-3.5 text-blue-600"></i>
-                        <span>Export PDF</span>
-                    </button>
-                </div>
-            </div>
-
-            <!-- 500-Unit Subsidy Progress Card -->
-            <div class="ui-card p-4 space-y-2.5">
-                <div class="flex items-center justify-between">
-                    <span class="text-xs font-bold text-slate-800 dark:text-slate-200">500-Unit Subsidy Limit</span>
-                    <span id="dash500ProgressText" class="text-xs font-semibold text-slate-900 dark:text-white tabular-nums">0 / 500 kWh</span>
-                </div>
-                <div class="w-full h-2 bg-slate-100 dark:bg-white/10 rounded-full overflow-hidden">
-                    <div id="dash500ProgressBar" class="h-full bg-[#2563EB] rounded-full transition-all duration-300" style="width: 0%"></div>
-                </div>
-                <p id="dashPaceNote" class="text-xs text-slate-500 dark:text-slate-400">
-                    200 units free when bi-monthly total stays ≤500 kWh.
-                </p>
             </div>
 
         </section>
@@ -541,12 +701,12 @@
 
                 <input type="range" id="simUnitsSlider" min="0" max="1200" step="10" value="450"
                     oninput="syncSimSlider(this.value)" class="w-full accent-[#2563EB] cursor-pointer">
-                <div class="flex justify-between text-[11px] text-slate-400">
-                    <span>200u</span>
-                    <span>400u</span>
-                    <span>500u</span>
-                    <span>800u</span>
-                    <span>1200u</span>
+                <div class="flex items-center justify-between gap-1.5 pt-0.5">
+                    <button type="button" onclick="syncSimSlider(200)" class="flex-1 py-1.5 rounded-lg ui-subcard text-[11px] font-semibold text-slate-600 dark:text-slate-300 tap-scale">200u</button>
+                    <button type="button" onclick="syncSimSlider(400)" class="flex-1 py-1.5 rounded-lg ui-subcard text-[11px] font-semibold text-slate-600 dark:text-slate-300 tap-scale">400u</button>
+                    <button type="button" onclick="syncSimSlider(500)" class="flex-1 py-1.5 rounded-lg ui-subcard text-[11px] font-semibold text-blue-600 dark:text-blue-400 tap-scale">500u</button>
+                    <button type="button" onclick="syncSimSlider(750)" class="flex-1 py-1.5 rounded-lg ui-subcard text-[11px] font-semibold text-slate-600 dark:text-slate-300 tap-scale">750u</button>
+                    <button type="button" onclick="syncSimSlider(1000)" class="flex-1 py-1.5 rounded-lg ui-subcard text-[11px] font-semibold text-slate-600 dark:text-slate-300 tap-scale">1000u</button>
                 </div>
 
                 <div id="simBreakdownList" class="pt-2.5 border-t border-slate-100 dark:border-white/8 space-y-2 text-xs"></div>
@@ -772,12 +932,31 @@
                 <span id="modalPrevReadingHint" class="font-bold text-slate-900 dark:text-white tabular-nums">0 kWh</span>
             </div>
 
+            <!-- Entry Mode Toggle: Absolute Meter Reading vs Direct Units Added -->
+            <div class="grid grid-cols-2 gap-1 p-1 rounded-xl ui-subcard">
+                <button type="button" id="entryModeReadingBtn" onclick="setEntryMode('reading')"
+                    class="py-2 px-3 rounded-lg text-xs font-semibold transition bg-white dark:bg-[#161920] text-slate-900 dark:text-white shadow-2xs">
+                    Meter Reading (kWh)
+                </button>
+                <button type="button" id="entryModeUnitsBtn" onclick="setEntryMode('units')"
+                    class="py-2 px-3 rounded-lg text-xs font-medium transition text-slate-500 dark:text-slate-400">
+                    + Units Used
+                </button>
+            </div>
+
             <div class="space-y-3">
                 <div>
-                    <label for="inputNewReading" class="text-xs font-semibold text-slate-600 dark:text-slate-300 block mb-1">Current Reading (kWh)</label>
+                    <label id="inputReadingLabel" for="inputNewReading" class="text-xs font-semibold text-slate-600 dark:text-slate-300 block mb-1">Current Reading (kWh)</label>
                     <input type="number" id="inputNewReading" step="0.1" placeholder="e.g. 4735"
                         oninput="updateLiveEntryPreview()"
                         class="w-full px-3.5 py-3 rounded-xl ui-subcard text-lg font-bold text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-600 tabular-nums">
+                    <!-- Quick Increment Buttons for Fast Entry -->
+                    <div class="flex items-center gap-1.5 mt-2">
+                        <button type="button" onclick="quickAddUnits(10)" class="flex-1 py-1.5 rounded-lg bg-blue-50 dark:bg-blue-500/15 text-blue-700 dark:text-blue-300 text-xs font-bold tap-scale">+10</button>
+                        <button type="button" onclick="quickAddUnits(25)" class="flex-1 py-1.5 rounded-lg bg-blue-50 dark:bg-blue-500/15 text-blue-700 dark:text-blue-300 text-xs font-bold tap-scale">+25</button>
+                        <button type="button" onclick="quickAddUnits(50)" class="flex-1 py-1.5 rounded-lg bg-blue-50 dark:bg-blue-500/15 text-blue-700 dark:text-blue-300 text-xs font-bold tap-scale">+50</button>
+                        <button type="button" onclick="quickAddUnits(100)" class="flex-1 py-1.5 rounded-lg bg-blue-50 dark:bg-blue-500/15 text-blue-700 dark:text-blue-300 text-xs font-bold tap-scale">+100</button>
+                    </div>
                 </div>
                 <div class="grid grid-cols-2 gap-3 items-end">
                     <div class="min-w-0">
@@ -787,9 +966,15 @@
                     </div>
                     <div class="min-w-0">
                         <label for="inputReadingNote" class="text-xs font-semibold text-slate-600 dark:text-slate-300 block mb-1.5">Tag / Note</label>
-                        <input type="text" id="inputReadingNote" placeholder="e.g. CASUAL"
+                        <input type="text" id="inputReadingNote" placeholder="e.g. Weekly Check"
                             class="w-full h-12 px-3 rounded-xl ui-subcard text-sm font-normal text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-600">
                     </div>
+                </div>
+                <!-- One-Tap Note Chips -->
+                <div class="flex items-center gap-1.5 flex-wrap">
+                    <button type="button" onclick="setQuickNote('Weekly Check')" class="px-2.5 py-1 rounded-full ui-subcard text-[11px] font-medium text-slate-600 dark:text-slate-300 tap-scale">Weekly Check</button>
+                    <button type="button" onclick="setQuickNote('Routine')" class="px-2.5 py-1 rounded-full ui-subcard text-[11px] font-medium text-slate-600 dark:text-slate-300 tap-scale">Routine</button>
+                    <button type="button" onclick="setQuickNote('End of Month')" class="px-2.5 py-1 rounded-full ui-subcard text-[11px] font-medium text-slate-600 dark:text-slate-300 tap-scale">End of Month</button>
                 </div>
             </div>
 
@@ -816,6 +1001,7 @@
     <div id="resetModal"
         class="fixed inset-0 z-50 hidden bg-slate-950/45 flex items-end sm:items-center justify-center p-0 sm:p-4">
         <div class="ui-card w-full max-w-md rounded-t-3xl sm:rounded-2xl p-6 pb-safe-modal space-y-4">
+            <div class="sheet-handle sm:hidden"></div>
             <div class="flex items-center justify-between">
                 <div>
                     <h3 class="text-[17px] font-bold text-slate-900 dark:text-white">Reset Bi-Month Cycle (28th)</h3>
@@ -863,6 +1049,7 @@
     <div id="meterFormModal"
         class="fixed inset-0 z-50 hidden bg-slate-950/45 flex items-end sm:items-center justify-center p-0 sm:p-4">
         <div class="ui-card w-full max-w-md rounded-t-3xl sm:rounded-2xl p-6 pb-safe-modal space-y-4">
+            <div class="sheet-handle sm:hidden"></div>
             <div class="flex items-center justify-between">
                 <div>
                     <h3 id="meterFormTitle" class="text-[17px] font-bold text-slate-900 dark:text-white">Add EB Meter</h3>
@@ -927,6 +1114,7 @@
     <div id="reminderModal"
         class="fixed inset-0 z-50 hidden bg-slate-950/45 flex items-end sm:items-center justify-center p-0 sm:p-4">
         <div class="ui-card w-full max-w-md rounded-t-3xl sm:rounded-2xl p-6 pb-safe-modal space-y-4">
+            <div class="sheet-handle sm:hidden"></div>
             <div class="flex items-center justify-between">
                 <div>
                     <h3 class="text-[17px] font-bold text-slate-900 dark:text-white">Weekly Reminder</h3>
@@ -994,6 +1182,7 @@
     <div id="recycleBinModal"
         class="fixed inset-0 z-50 hidden bg-slate-950/45 flex items-end sm:items-center justify-center p-0 sm:p-4">
         <div class="ui-card w-full max-w-md rounded-t-3xl sm:rounded-2xl p-6 pb-safe-modal max-h-[90vh] overflow-y-auto space-y-4">
+            <div class="sheet-handle sm:hidden"></div>
             <div class="flex items-center justify-between">
                 <div>
                     <h3 class="text-[17px] font-bold text-slate-900 dark:text-white">Recycle Bin</h3>
@@ -1512,6 +1701,38 @@
             const headerMeterName = document.getElementById('headerActiveMeterName');
             if (headerMeterName) headerMeterName.textContent = meter.name;
 
+            // Quick Horizontal Meter Switcher Chips on Dashboard
+            const chipsBar = document.getElementById('dashMeterChipsBar');
+            if (chipsBar) {
+                const chipsHtml = appState.meters.map(item => {
+                    const im = getMeterMetrics(item);
+                    const isAct = item.id === meter.id;
+                    const scPill = item.serviceNo
+                        ? `<span class="px-1.5 py-0.5 rounded-md text-[9.5px] font-extrabold tracking-wide ${isAct ? 'bg-amber-300 text-amber-950' : 'bg-amber-100 dark:bg-amber-500/20 text-amber-800 dark:text-amber-300'}">${escapeHTML(item.serviceNo)}</span>`
+                        : '';
+                    return `
+                        <button type="button" onclick="selectMeter('${item.id}')"
+                            class="shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-full text-xs font-semibold transition tap-scale ${
+                                isAct
+                                    ? 'bg-[#2563EB] text-white shadow-sm'
+                                    : 'ui-card text-slate-700 dark:text-slate-200 hover:opacity-90'
+                            }">
+                            <span class="max-w-[120px] truncate">${escapeHTML(item.name)}</span>
+                            ${scPill}
+                            <span class="px-1.5 py-0.5 rounded-md text-[10px] font-extrabold tabular-nums ${isAct ? 'bg-white/20 text-white' : 'bg-blue-50 dark:bg-blue-500/15 text-blue-700 dark:text-blue-300'}">${Math.round(im.actualUnits)} u</span>
+                        </button>
+                    `;
+                }).join('');
+                const addChip = `
+                    <button type="button" onclick="openMeterFormModal()"
+                        class="shrink-0 inline-flex items-center gap-1 px-3 py-2 rounded-full ui-subcard text-xs font-semibold text-blue-600 dark:text-blue-400 tap-scale">
+                        <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+                        <span>New</span>
+                    </button>
+                `;
+                chipsBar.innerHTML = chipsHtml + addChip;
+            }
+
             const quickList = document.getElementById('quickMeterList');
             if (quickList) {
                 quickList.innerHTML = appState.meters.map(item => {
@@ -1529,10 +1750,25 @@
                 }).join('');
             }
 
-            // 1. 2x2 Color-Tinted KPI Grid
+            // 1. Hero Cycle Card + 2x2 Color-Tinted KPI Grid
+            const heroUnitsEl = document.getElementById('heroCycleUnits');
+            const heroBillEl = document.getElementById('heroCycleBill');
+            const heroDaysEl = document.getElementById('heroCycleDays');
+            const heroScEl = document.getElementById('heroConsumerNoBadge');
+            if (heroUnitsEl) heroUnitsEl.textContent = Math.round(m.actualUnits).toLocaleString('en-IN');
+            if (heroBillEl) heroBillEl.textContent = `₹${m.actualBillObj.total.toLocaleString('en-IN')}`;
+            if (heroDaysEl) heroDaysEl.textContent = `${m.elapsedDays} / ${m.totalCycleDays} days`;
+            if (heroScEl) {
+                if (meter.serviceNo) {
+                    heroScEl.textContent = `SC ${meter.serviceNo}`;
+                    heroScEl.classList.remove('hidden');
+                } else {
+                    heroScEl.classList.add('hidden');
+                }
+            }
+
             document.getElementById('kpiTotalMeters').textContent = String(appState.meters.length);
             document.getElementById('kpiActiveMeterSub').textContent = meter.serviceNo ? `${meter.name} (${meter.serviceNo})` : meter.name;
-
             document.getElementById('kpiThisCycleUnits').textContent = Math.round(m.actualUnits).toLocaleString('en-IN');
             document.getElementById('kpiThisCycleSub').textContent = `units (${m.elapsedDays}/${m.totalCycleDays}d)`;
 
@@ -1581,13 +1817,13 @@
             document.getElementById('dash500ProgressText').textContent = `${Math.round(m.actualUnits)} / 500 kWh`;
 
             if (m.actualUnits > 500) {
-                bar.className = 'h-full bg-red-600 rounded-full transition-all duration-300';
+                bar.className = 'h-full bg-red-400 rounded-full transition-all duration-500';
                 document.getElementById('dashPaceNote').textContent = 'Above 500 units: free subsidy drops from 200u to 100u & upper slabs apply.';
             } else if (m.actualUnits > 400) {
-                bar.className = 'h-full bg-amber-500 rounded-full transition-all duration-300';
+                bar.className = 'h-full bg-amber-300 rounded-full transition-all duration-500';
                 document.getElementById('dashPaceNote').textContent = `Caution: ${m.unitsLeft500} kWh remaining before crossing the 500-unit subsidy tier.`;
             } else {
-                bar.className = 'h-full bg-[#2563EB] rounded-full transition-all duration-300';
+                bar.className = 'h-full bg-emerald-300 rounded-full transition-all duration-500';
                 document.getElementById('dashPaceNote').textContent = `${m.unitsLeft500} kWh remaining inside the 200-unit free tier (≤500u).`;
             }
 
@@ -1640,7 +1876,7 @@
                     ? `<button type="button" onclick="deleteMeter('${item.id}')" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold ${pendingDeleteMeterId === item.id ? 'bg-red-600 text-white' : 'bg-red-50 dark:bg-red-500/15 text-red-600 dark:text-red-400'}">${pendingDeleteMeterId === item.id ? 'Confirm?' : 'Delete'}</button>`
                     : '';
                 const consumerChip = item.serviceNo
-                    ? `<span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-100 dark:bg-amber-500/20 text-amber-800 dark:text-amber-300">SC ${escapeHTML(item.serviceNo)}</span>`
+                    ? `<span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-amber-300 text-amber-950">SC ${escapeHTML(item.serviceNo)}</span>`
                     : '';
                 const checkBtnClasses = isChecked
                     ? 'bg-[#2563EB] text-white border-[#2563EB]'
@@ -1658,9 +1894,11 @@
                                 ${consumerChip}
                                 ${isActive ? '<span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#2563EB] text-white">Active</span>' : ''}
                             </div>
-                            <span class="text-xs text-slate-500 dark:text-slate-400 block mt-0.5 tabular-nums">
-                                ${Math.round(m.actualUnits)} kWh · ₹${m.actualBillObj.total} · ${formatDisplayDate(m.startStr)}
-                            </span>
+                            <div class="flex items-center gap-1.5 mt-1 flex-wrap">
+                                <span class="px-2 py-0.5 rounded-md bg-blue-600 text-white text-[11px] font-extrabold tabular-nums">${Math.round(m.actualUnits)} units</span>
+                                <span class="text-xs font-semibold text-slate-600 dark:text-slate-300 tabular-nums">₹${m.actualBillObj.total}</span>
+                                <span class="text-[11px] text-slate-400">· ${formatDisplayDate(m.startStr)}</span>
+                            </div>
                         </div>
                         <div class="flex items-center gap-1.5 shrink-0">
                             <button type="button" onclick="openMeterFormModal('${item.id}')" class="w-8 h-8 rounded-lg bg-white dark:bg-[#161920] border border-slate-200/70 dark:border-white/10 text-slate-600 dark:text-slate-300 flex items-center justify-center">
@@ -1699,6 +1937,7 @@
 
         function renderHistoryTimeline(meter, m) {
             const container = document.getElementById('readingsTimelineContainer');
+            if (!container) return;
             document.getElementById('historyCountLabel').textContent = `${m.sortedReadings.length} check${m.sortedReadings.length === 1 ? '' : 's'} logged`;
 
             if (m.sortedReadings.length === 0) {
@@ -1994,12 +2233,63 @@
             updateLiveEntryPreview();
         }
 
+        let currentEntryMode = 'reading';
+
+        function setEntryMode(mode) {
+            currentEntryMode = mode;
+            const rBtn = document.getElementById('entryModeReadingBtn');
+            const uBtn = document.getElementById('entryModeUnitsBtn');
+            const lbl = document.getElementById('inputReadingLabel');
+            const inp = document.getElementById('inputNewReading');
+            const activeCls = 'py-2 px-3 rounded-lg text-xs font-semibold transition bg-white dark:bg-[#161920] text-slate-900 dark:text-white shadow-2xs';
+            const inactiveCls = 'py-2 px-3 rounded-lg text-xs font-medium transition text-slate-500 dark:text-slate-400';
+
+            if (rBtn && uBtn) {
+                rBtn.className = mode === 'reading' ? activeCls : inactiveCls;
+                uBtn.className = mode === 'units' ? activeCls : inactiveCls;
+            }
+            if (lbl && inp) {
+                if (mode === 'units') {
+                    lbl.textContent = 'Units Consumed Since Last Check';
+                    inp.placeholder = 'e.g. 45';
+                } else {
+                    const m = getMeterMetrics(getActiveMeter());
+                    lbl.textContent = 'Current Reading (kWh)';
+                    inp.placeholder = `e.g. ${m.currentKwh + 25}`;
+                }
+            }
+            inp.value = '';
+            updateLiveEntryPreview();
+            triggerHaptic('light');
+        }
+
+        function quickAddUnits(amount) {
+            const inp = document.getElementById('inputNewReading');
+            const m = getMeterMetrics(getActiveMeter());
+            let currentVal = parseFloat(inp.value);
+            if (currentEntryMode === 'units') {
+                if (isNaN(currentVal)) currentVal = 0;
+                inp.value = +(currentVal + amount).toFixed(1);
+            } else {
+                if (isNaN(currentVal) || currentVal < m.currentKwh) currentVal = m.currentKwh;
+                inp.value = +(currentVal + amount).toFixed(1);
+            }
+            updateLiveEntryPreview();
+            triggerHaptic('light');
+        }
+
+        function setQuickNote(text) {
+            const noteInput = document.getElementById('inputReadingNote');
+            if (noteInput) noteInput.value = text;
+            triggerHaptic('light');
+        }
+
         function openReadingModal() {
             clearUnreadNotificationBadge();
             const meter = getActiveMeter();
             populateReadingModalMeterSelector(meter.id);
             syncReadingModalMeterContext(meter);
-            document.getElementById('inputNewReading').value = '';
+            setEntryMode('reading');
             document.getElementById('inputReadingDate').value = getTodayStr();
             document.getElementById('inputReadingNote').value = '';
             document.getElementById('liveEntryPreview').classList.add('hidden');
@@ -2011,18 +2301,25 @@
         function updateLiveEntryPreview() {
             const meter = getActiveMeter();
             const m = getMeterMetrics(meter);
-            const val = parseFloat(document.getElementById('inputNewReading').value);
+            const rawVal = parseFloat(document.getElementById('inputNewReading').value);
             const previewBox = document.getElementById('liveEntryPreview');
 
-            if (isNaN(val) || val < m.currentKwh) {
+            if (isNaN(rawVal) || rawVal < 0) {
                 previewBox.classList.add('hidden');
                 return;
             }
-            const delta = +(val - m.currentKwh).toFixed(1);
-            const totalUnits = +(val - m.openingKwh).toFixed(1);
+
+            const finalReading = currentEntryMode === 'units' ? +(m.currentKwh + rawVal).toFixed(1) : rawVal;
+            if (finalReading < m.currentKwh) {
+                previewBox.classList.add('hidden');
+                return;
+            }
+
+            const delta = +(finalReading - m.currentKwh).toFixed(1);
+            const totalUnits = +(finalReading - m.openingKwh).toFixed(1);
             const bill = calculateTNEBBill(totalUnits, meter.tariff);
 
-            document.getElementById('previewDeltaUnits').textContent = `+${delta} kWh`;
+            document.getElementById('previewDeltaUnits').textContent = `+${delta} kWh (New: ${finalReading} kWh)`;
             document.getElementById('previewTotalBill').textContent = `${Math.round(totalUnits)} kWh · ₹${bill.total.toLocaleString('en-IN')}`;
             previewBox.classList.remove('hidden');
         }
@@ -2034,14 +2331,16 @@
             }
             const meter = getActiveMeter();
             const m = getMeterMetrics(meter);
-            const val = parseFloat(document.getElementById('inputNewReading').value);
+            const rawVal = parseFloat(document.getElementById('inputNewReading').value);
             const dateVal = document.getElementById('inputReadingDate').value || getTodayStr();
             const noteVal = document.getElementById('inputReadingNote').value.trim();
 
-            if (isNaN(val)) {
-                showToast('Please enter a valid kWh reading', 'error');
+            if (isNaN(rawVal) || rawVal < 0) {
+                showToast('Please enter a valid number', 'error');
                 return;
             }
+
+            const val = currentEntryMode === 'units' ? +(m.currentKwh + rawVal).toFixed(1) : rawVal;
             if (val < m.currentKwh) {
                 showToast(`Reading cannot be less than previous (${m.currentKwh} kWh)`, 'error');
                 return;
